@@ -1,0 +1,36 @@
+header {
+  background-color: @colors[primary];
+  position: sticky;
+  top: 0;
+  left: 0;
+
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: @containerPadY 0;
+  }
+
+  .branding img {
+  max-width: 100px; // escolha o tamanho que ficar bom pra você
+  height: auto;
+    object-fit: cover; // garante que a imagem preencha sem distorcer
+      border-radius: 50%; // deixa redonda
+      display: block;
+}
+
+  .menu {
+    display: flex;
+
+    li {
+      font-weight: bold;
+      margin-left: 24px;
+
+      a {
+        color: @colors[link];
+        text-decoration: none;
+      }
+    }
+  }
+}

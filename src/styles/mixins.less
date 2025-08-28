@@ -1,0 +1,22 @@
+// Centraliza container
+.container-mixin() {
+  max-width: @containerMax;
+  width: 100%;
+  margin: 0 auto;
+}
+
+// Botão reutilizável
+.button(@bg, @hoverBg, @txtColor: #fff) {
+  display: block;
+  background-color: @bg;
+  color: @txtColor;
+  text-align: center;
+  padding: 8px 0;
+  border-radius: @radiusMd;
+  margin-top: 8px;
+  text-decoration: none;
+
+  &:hover {
+    background-color: @hoverBg;
+  }
+}
